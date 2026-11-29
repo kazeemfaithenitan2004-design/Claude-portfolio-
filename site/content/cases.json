@@ -23,11 +23,15 @@
       "results": [
         "Facebook: about 1M content views and 441K viewers across a 28-day window (Meta analytics).",
         "Best-performing Facebook reel: 250,805 views.",
-        "X: 605.1K impressions and 8.2K engagements over 14 Sep to 10 Oct (X Analytics)."
+        "X: 1M impressions, 10.9K engagements, 1% engagement rate and 1.5K profile visits (latest analytics snapshot).",
+        "X: 914.2K impressions, 10.1K engagements, 1.1% engagement rate and 1.4K profile visits (earlier analytics snapshot).",
+        "X: 605.1K impressions and 8.2K engagements over 14 Sep to 10 Oct (previous X Analytics period)."
       ],
       "screenshots": [
         "/images/upload/fb-views-28d.jpg",
         "/images/upload/x-analytics.jpg",
+        "/images/upload/x-analytics-914k.jpg",
+        "/images/upload/x-analytics-1m.jpg",
         "/images/upload/fb-best-post.jpg"
       ],
       "published": true
