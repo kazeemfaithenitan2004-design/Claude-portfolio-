@@ -126,7 +126,7 @@ safe('tools',()=>{H('tg',s.tools.map(t=>{const sl=LOGO[String(t.name).toLowerCas
  return `<div class="tl">${src?`<img src="${esc(src)}" alt="${esc(t.name)} logo" loading="lazy" onerror="this.outerHTML='<div class=mo>${esc(String(t.name)[0])}</div>'">`:`<div class="mo">${esc(String(t.name)[0])}</div>`}<span>${esc(t.name)}</span></div>`}).join(''))});
 safe('workflow',()=>{const w=s.workflow.map?s.workflow:DS.workflow;H('wf',w.map(x=>{const a=Array.isArray(x)?x:[x.icon,x.title,x.text];return `<div>${ic(a[0])}<h3>${esc(a[1])}</h3><p>${esc(a[2])}</p></div>`}).join(''))});
 safe('footer',()=>T('yr',new Date().getFullYear()));
-safe('reveal',()=>{const io=new IntersectionObserver(e=>e.forEach(y=>{if(y.isIntersecting){y.target.classList.add('in');io.unobserve(y.target)}}),{threshold:.08});document.querySelectorAll('.rv').forEach(x=>io.observe(x))});
+safe('reveal',()=>{const io=new IntersectionObserver(e=>e.forEach(y=>{if(y.isIntersecting){y.target.classList.add('in');io.unobserve(y.target)}}),{threshold:0});document.querySelectorAll('.rv').forEach(x=>io.observe(x))});
 safe('spy',()=>{const ids=['home','about','services','experience','results','tools','contact'],io=new IntersectionObserver(e=>e.forEach(y=>{if(y.isIntersecting)document.querySelectorAll('nav li a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+y.target.id))}),{rootMargin:'-45% 0px -50% 0px'});ids.forEach(i=>{const x=G(i);if(x)io.observe(x)})});
 })().catch(x=>console.error('[page] startup failed:',x));
 safe('ui',()=>{const b=G('mb'),n=G('nv');b.onclick=()=>b.setAttribute('aria-expanded',n.classList.toggle('open'));n.onclick=e=>{if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false')}};
