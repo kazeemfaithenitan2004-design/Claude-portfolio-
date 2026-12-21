@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kazeem Faith Enitan | Social Media Manager &amp; Community Manager</title>
 <meta name="description" content="Social Media Manager and Community Manager turning content into visibility, engagement and measurable growth.">
-<meta property="og:type" content="website"><meta property="og:title" content="Kazeem Faith Enitan | Social Media Manager &amp; Community Manager"><meta property="og:description" content="Turning content into visibility, engagement and measurable growth."><meta property="og:image" content="https://kazeem-portforlio.netlify.app/images/upload/portrait.jpg"><meta name="theme-color" content="#171C26">
+<meta property="og:type" content="website"><meta property="og:title" content="Kazeem Faith Enitan | Social Media Manager &amp; Community Manager"><meta property="og:description" content="Turning content into visibility, engagement and measurable growth."><meta property="og:image" content="https://kazeem-portforlio.netlify.app/images/upload/portrait.jpg?v=2"><meta name="theme-color" content="#171C26">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -52,19 +52,51 @@ dialog{background:var(--n);border:1px solid var(--l);border-radius:12px;padding:
 #mb{display:block}nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--n);padding:12px 20px 18px;border-bottom:1px solid var(--l)}nav ul.open{display:flex}}
 @media(max-width:520px){.st{grid-template-columns:1fr}.wf{grid-template-columns:1fr}.sv{grid-template-columns:1fr}.sv>div:last-child{grid-column:1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+/* warm editorial theme */
+:root{--n:#211F22;--s:#FFFCF7;--w:#F8F3EA;--b:#7A1F35;--bd:#7A1F35;--m:#655C58;--mt:#574F4C;--l:#E4D9C8;--c:#D8C3A0}
+body{background:var(--w);color:var(--n)}.sl{background:#F1E9DC}
+nav,.hero,footer,dialog{--s:#302C31;--m:#D2C9BD;--l:#453F44;color:#F8F3EA}
+nav{background:rgba(33,31,34,.96)}nav b,footer b{color:#F8F3EA}nav li a.on{box-shadow:inset 0 -2px var(--c)}
+.hero,footer,dialog{background:#211F22}.hero h1 em,.hero .k{color:var(--c)}footer a:hover{color:#fff}
+.k{color:var(--b)}h2{letter-spacing:-.01em;text-wrap:balance}
+.pri,.fl .on,dialog button{background:#7A1F35;border-color:#7A1F35;color:#FFF6E9}.pri:hover{background:#932A44}.hero .pri{border-color:var(--c)}.fl .on:hover{color:#FFF6E9}
+.fl button:not(.on):hover,.gal b{color:var(--n)}:focus-visible{outline-color:var(--b)}nav :focus-visible,.hero :focus-visible,footer :focus-visible,dialog :focus-visible{outline-color:var(--c)}
+.kp,.gal figure,.tl,.pj{background:var(--s);border:1px solid var(--l);box-shadow:0 1px 2px #4a2c1a0f,0 10px 28px #4a2c1a0d}
+.kp:hover,.tl:hover{transform:none}.kp:hover{border-color:var(--l)}.kp i{background:#F1E9DC;color:var(--n)}
+.sv:hover{padding-left:0;background:none}
+.tl .mo{background:var(--n);color:#F8F3EA}.tl .mo.canva{border-radius:50%;background:var(--b)}.tl .mo.capcut{background:var(--c);color:var(--n);border-radius:4px}.tl small{display:block;color:var(--m)}
+.pf{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
+.pf:before{background:var(--c);box-shadow:0 30px 60px #0007}.pf img{box-shadow:0 18px 40px #0008,0 0 0 1px #d8c3a066}
+/* projects */
+.pj{border-radius:14px;padding:clamp(18px,4vw,36px)}.pj h3{font-size:2.2rem;margin:12px 0 8px}.pj h4{margin:30px 0 10px;color:var(--b)}
+.tag{display:inline-block;border:1px solid var(--b);color:var(--b);border-radius:8px;padding:5px 12px;font-size:.8rem;font-weight:600}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:14px}.g3>div{border-top:2px solid var(--c);padding-top:10px}
+.cal{list-style:none;padding:0}.cal li{display:grid;grid-template-columns:70px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--l)}
+.mk{border:1px dashed #A8936C;border-radius:12px;background:#F1E9DC;padding:14px 16px;color:var(--m)}.mk div{display:flex;gap:8px}.mk img{flex:1;min-width:0;max-width:180px;aspect-ratio:4/5;object-fit:cover;border-radius:8px;margin-top:12px}
+/* mobile overflow guards */
+.hero .w>*,.ab>*,.cs>*,.sv>*,.wf>*,.gal>*,.kg>*{min-width:0}.btn{max-width:100%;overflow-wrap:anywhere}h1,h3,.kp b{overflow-wrap:break-word}
+.kg{grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr))}.gal{grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr))}
+@media(max-width:900px){.hero .w,.ab,.cs{grid-template-columns:minmax(0,1fr)}.hero{padding:44px 0 64px}.hero h1{font-size:clamp(2.6rem,13vw,4.5rem)}.pf{width:calc(100% - 12px);margin:0 auto 14px 0}nav b{font-size:1rem}nav ul.open{max-height:calc(100dvh - 64px);overflow-y:auto}}
+@media(prefers-reduced-motion:reduce){.pf{transform:none;transition:none}.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style></head><body>
 <nav><div class="w"><b>Kazeem Faith Enitan</b><button id="mb" aria-expanded="false" aria-controls="nv">Menu</button>
-<ul id="nv"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#experience">Experience</a></li><li><a href="#results">Results</a></li><li><a href="#tools">Tools</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<ul id="nv"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#results">Results</a></li><li><a href="#tools">Tools</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
 <main>
 <section class="hero" id="home"><div class="w"><div>
 <p class="k" style="margin-bottom:6px">Social Media Manager · Community Manager</p>
 <h1 id="nm">Kazeem <em>Faith</em> Enitan</h1><h2 id="hl">Turning content into visibility, engagement and measurable growth.</h2>
 <p id="in">I help brands strengthen their online presence through strategic social media management, content planning, engaging storytelling, community development and data-driven performance analysis.</p>
 <div class="row"><a class="btn pri" id="mail" href="mailto:kazeemfaithenitan@gmail.com">Contact Me</a><a class="btn out" id="cv" href="#" download hidden>Download CV</a></div><div class="soc" id="soc"></div></div>
-<div class="pf"><img id="pi" src="/images/upload/portrait.jpg" alt="Kazeem Faith Enitan, Social Media Manager and Community Manager" width="900" height="1125" fetchpriority="high" onerror="imgFail(this)"></div></div></section>
-<section class="lt" id="about"><div class="w ab rv"><div><img id="ai" src="/images/upload/portrait.jpg" alt="Portrait of Kazeem Faith Enitan" loading="lazy" onerror="imgFail(this)"></div><div><p class="k">About me</p><h2>Creative thinking, backed by data.</h2><p id="at"></p><div class="tags" id="ex"></div><ul class="st" id="stl"></ul></div></div></section>
+<div class="pf"><img id="pi" src="/images/upload/portrait.jpg?v=2" alt="Kazeem Faith Enitan, Social Media Manager and Community Manager" width="900" height="1125" fetchpriority="high" onerror="imgFail(this)"></div></div></section>
+<section class="lt" id="about"><div class="w ab rv"><div><img id="ai" src="/images/upload/portrait.jpg?v=2" alt="Portrait of Kazeem Faith Enitan" loading="lazy" onerror="imgFail(this)"></div><div><p class="k">About me</p><h2>Creative thinking, backed by data.</h2><p id="at"></p><div class="tags" id="ex"></div><ul class="st" id="stl"></ul></div></div></section>
 <section id="services"><div class="w rv"><p class="k">Services</p><h2>What I do</h2><p class="sub">Six areas of practical social media and community work.</p><div id="sv"></div></div></section>
 <section class="lt" id="experience"><div class="w rv"><p class="k">Selected brand experience</p><h2 id="ct">Selected Brand Experience</h2><p class="sub" id="ci"></p><div id="cs"></div></div></section>
+<section id="projects"><div class="w rv"><p class="k">Creative projects</p><h2>Concept work</h2><p class="sub">Self-initiated ideas, kept separate from brand experience.</p>
+<article class="pj"><span class="tag">Conceptual Project · Coming Soon</span><h3>Ivory Skin</h3><p>A social campaign concept built for an imagined skincare line.</p>
+<h4>Campaign concepts</h4><div class="g3"><div><b>Ritual, not routine</b><p>Calm everyday moments built around skincare.</p></div><div><b>Skin, as it is</b><p>Texture-honest visuals and plain-language captions.</p></div><div><b>Ask Ivory</b><p>A recurring question-and-answer series.</p></div></div>
+<h4>Content pillars</h4><div class="g3"><div>Education</div><div>Community</div><div>Product storytelling</div></div>
+<h4>Sample calendar (one week)</h4><ul class="cal"><li><b>Mon</b><span>Education: how to layer a simple routine (carousel)</span></li><li><b>Wed</b><span>Community: “What does your skin need this week?” (poll)</span></li><li><b>Fri</b><span>Product story: texture close-up (short video)</span></li><li><b>Sun</b><span>Brand mood: slow-morning ritual (photo post)</span></li></ul><h4>Mockups</h4><div class="mk">Feed, Story and Reel mockups coming soon.<div><img src="/images/upload/ivory-skin-feed.jpg" alt="Ivory Skin concept: feed post mockup" hidden onload="this.hidden=false" onerror="this.remove()"><img src="/images/upload/ivory-skin-story.jpg" alt="Ivory Skin concept: story mockup" hidden onload="this.hidden=false" onerror="this.remove()"><img src="/images/upload/ivory-skin-reel.jpg" alt="Ivory Skin concept: reel cover mockup" hidden onload="this.hidden=false" onerror="this.remove()"></div></div></article></div></section>
 <section class="sl" id="results"><div class="w rv"><p class="k">Analytics &amp; measurable results</p><h2>Results from real account analytics</h2>
 <p class="nt">Each figure comes from a platform screenshot for the period shown on its card. Periods differ between cards, the figures are historical rather than live, and they should not be added together.</p>
 <div id="km"></div><h3 class="pl">Analytics screenshots</h3><div class="fl" id="gf"></div><div class="gal" id="gl"></div></div></section>
@@ -73,7 +105,7 @@ dialog{background:var(--n);border:1px solid var(--l);border-radius:12px;padding:
 <section class="sl ct" id="contact"><div class="w rv"><p class="k">Contact</p><h2 id="ch">Let's work together</h2><p class="sub" id="cx">I'm open to opportunities to collaborate with brands, businesses and teams looking to strengthen their social media presence and build engaged online communities.</p><div class="row"><a class="btn pri" id="mail2" href="mailto:kazeemfaithenitan@gmail.com">kazeemfaithenitan@gmail.com</a></div><div class="soc" id="soc2"></div></div></section>
 </main>
 <footer><div class="w"><div><b>Kazeem Faith Enitan</b><p>Social Media Manager | Community Manager<br>Strategy, content, community and analytics.</p></div>
-<ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#experience">Experience</a></li><li><a href="#results">Results</a></li><li><a href="#tools">Tools</a></li><li><a href="#contact">Contact</a></li></ul>
+<ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#results">Results</a></li><li><a href="#tools">Tools</a></li><li><a href="#contact">Contact</a></li></ul>
 <p>&copy; <span id="yr"></span> Kazeem Faith Enitan. All rights reserved.</p></div></footer>
 <dialog id="lb"><button id="lbx" aria-label="Close">Close</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
 <script>
@@ -103,7 +135,7 @@ function filt(box,items,key,draw){const cats=['All',...new Set(items.map(i=>i[ke
 const [site,sv,cs,an]=await Promise.all([load('site'),load('services'),load('cases'),load('metrics')]);
 const s={...DS,...(site||{})};
 safe('hero',()=>{const hl=s.highlight&&s.name.includes(s.highlight)?esc(s.name).replace(esc(s.highlight),`<em>${esc(s.highlight)}</em>`):esc(s.name);H('nm',hl);T('hl',s.headline);T('in',s.intro);
- const pi=G('pi');if(pi&&s.photo)pi.src=ip(s.photo);const ai=G('ai');if(ai&&(s.about_photo||s.photo))ai.src=ip(s.about_photo||s.photo);
+ const pi=G('pi');const pv=u=>ip(u).replace(/(\/portrait\.jpg)$/,'$1?v=2');if(pi&&s.photo)pi.src=pv(s.photo);const ai=G('ai');if(ai&&(s.about_photo||s.photo))ai.src=pv(s.about_photo||s.photo);
  const mail='mailto:'+s.email;G('mail').href=mail;G('mail2').href=mail;T('mail2',s.email);
  if(s.cv){const c=G('cv');c.href=s.cv;c.hidden=false}
  const L=[['LinkedIn',s.linkedin],['X',s.x],['Instagram',s.instagram],['Facebook',s.facebook]].filter(l=>l[1]&&/^https?:\/\//.test(l[1])).map(l=>`<a href="${esc(l[1])}" target="_blank" rel="noopener">${l[0]}</a>`).join('');H('soc',L);H('soc2',L);
@@ -120,15 +152,19 @@ safe('analytics',()=>{const m=an&&an.metrics||[],g=an&&an.gallery||[];
  const ord=['Total followers','Followers gained','Impressions','Reach','Engagement rate','Content views','Profile visits','Best-performing post'],rk=x=>{const i=ord.indexOf(x.metric);return i<0?99:i};
  const pl=[...new Set(m.map(x=>x.platform))];
  H('km',pl.map(p=>{const a=m.filter(x=>x.platform===p&&x.value&&String(x.value).trim()&&String(x.value).trim()!=='0').sort((x,y)=>rk(x)-rk(y));if(!a.length)return'';
-  return `<h3 class="pl">${esc(p)}</h3><div class="kg">${a.map(x=>{const t=(x.trend||[]).filter(y=>y.value!=null),mx=Math.max(...t.map(y=>y.value),1);return `<div class="kp"><small>${esc(x.metric)}</small><b>${esc(x.value)}</b><i>${esc(x.period)}</i>${x.note?`<small style="margin-top:10px">${esc(x.note)}</small>`:''}${t.length>1?`<div class="bars" role="img" aria-label="${esc(x.metric)} trend">${t.map(y=>`<u title="${esc(y.label)}: ${y.value}" style="height:${y.value/mx*100}%"></u>`).join('')}</div>`:''}</div>`}).join('')}</div>`}).join(''));
+  const G2={};if(p==='X'){const seen={},tot={};a.forEach(x=>{const k=x.period+'|'+x.metric;tot[k]=(tot[k]||0)+1});a.forEach(x=>{const k=x.period+'|'+x.metric;seen[k]=(seen[k]||0)+1;const key=x.period+(tot[k]>1?' · snapshot '+seen[k]:'');(G2[key]=G2[key]||[]).push(x)})}else G2['']=a;
+  return `<h3 class="pl">${esc(p)}</h3>`+Object.entries(G2).map(([w,a])=>`${w?`<p class="k" style="margin:20px 0 10px">${esc(w)}</p>`:''}<div class="kg">${a.map(x=>{const t=(x.trend||[]).filter(y=>y.value!=null),mx=Math.max(...t.map(y=>y.value),1);return `<div class="kp"><small>${esc(x.metric==='Total followers'&&p==='Facebook'?'Followers · '+(/earlier/i.test(x.period+' '+x.note)?'Earlier':'Later')+' snapshot':x.metric)}</small><b>${esc(x.value)}</b><i>${esc(x.period)}</i>${x.note?`<small style="margin-top:10px">${esc(x.note)}</small>`:''}${t.length>1?`<div class="bars" role="img" aria-label="${esc(x.metric)} trend">${t.map(y=>`<u title="${esc(y.label)}: ${y.value}" style="height:${y.value/mx*100}%"></u>`).join('')}</div>`:''}</div>`}).join('')}</div>`).join('')}).join(''));
  if(g.length)filt(G('gf'),g,'category',a=>H('gl',a.map(x=>`<figure>${IM(x.image,x.title+' analytics screenshot',1).replace('<img','<img data-z="'+esc(x.title+'. '+(x.caption||'')+(x.date?' ('+x.date+')':''))+'"')}<figcaption><em>${esc(x.category)}</em><b>${esc(x.title)}</b>${esc(x.caption)}${x.date?`<br>${esc(x.date)}`:''}</figcaption></figure>`).join('')))});
-safe('tools',()=>{H('tg',s.tools.map(t=>{const sl=LOGO[String(t.name).toLowerCase()],src=t.logo?ip(t.logo):sl?'https://cdn.simpleicons.org/'+sl:'';
+safe('tools',()=>{H('tg',s.tools.map(t=>{const sl=LOGO[String(t.name).toLowerCase()],nm=String(t.name).toLowerCase(),mm={canva:['Cv','Design & graphics'],capcut:['Cc','Video editing']}[nm];if(mm&&!t.logo)return `<div class="tl"><div class="mo ${nm}" aria-hidden="true">${mm[0]}</div><span>${esc(t.name)}</span><small>${mm[1]}</small></div>`;const src=t.logo?ip(t.logo):sl?'https://cdn.simpleicons.org/'+sl:'';
  return `<div class="tl">${src?`<img src="${esc(src)}" alt="${esc(t.name)} logo" loading="lazy" onerror="this.outerHTML='<div class=mo>${esc(String(t.name)[0])}</div>'">`:`<div class="mo">${esc(String(t.name)[0])}</div>`}<span>${esc(t.name)}</span></div>`}).join(''))});
 safe('workflow',()=>{const w=s.workflow.map?s.workflow:DS.workflow;H('wf',w.map(x=>{const a=Array.isArray(x)?x:[x.icon,x.title,x.text];return `<div>${ic(a[0])}<h3>${esc(a[1])}</h3><p>${esc(a[2])}</p></div>`}).join(''))});
 safe('footer',()=>T('yr',new Date().getFullYear()));
 safe('reveal',()=>{const io=new IntersectionObserver(e=>e.forEach(y=>{if(y.isIntersecting){y.target.classList.add('in');io.unobserve(y.target)}}),{threshold:0});document.querySelectorAll('.rv').forEach(x=>io.observe(x))});
-safe('spy',()=>{const ids=['home','about','services','experience','results','tools','contact'],io=new IntersectionObserver(e=>e.forEach(y=>{if(y.isIntersecting)document.querySelectorAll('nav li a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+y.target.id))}),{rootMargin:'-45% 0px -50% 0px'});ids.forEach(i=>{const x=G(i);if(x)io.observe(x)})});
+safe('spy',()=>{const ids=['home','about','services','experience','projects','results','tools','contact'],io=new IntersectionObserver(e=>e.forEach(y=>{if(y.isIntersecting)document.querySelectorAll('nav li a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+y.target.id))}),{rootMargin:'-45% 0px -50% 0px'});ids.forEach(i=>{const x=G(i);if(x)io.observe(x)})});
 })().catch(x=>console.error('[page] startup failed:',x));
+safe('tilt',()=>{const f=document.querySelector('.pf'),z=G('home');if(!f||!z||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const set=(x,y)=>{f.style.setProperty('--rx',x+'deg');f.style.setProperty('--ry',y+'deg')};
+ if(matchMedia('(hover:hover) and (pointer:fine)').matches){z.addEventListener('pointermove',e=>{const r=f.getBoundingClientRect(),c=v=>Math.max(-.5,Math.min(.5,v));set(-c((e.clientY-r.top)/r.height-.5)*6,c((e.clientX-r.left)/r.width-.5)*6)});z.addEventListener('pointerleave',()=>set(0,0))}
+ else addEventListener('scroll',()=>{const r=f.getBoundingClientRect();if(r.bottom>0)set(Math.max(0,Math.min(4,(80-r.top)/60)),0)},{passive:true})});
 safe('ui',()=>{const b=G('mb'),n=G('nv');b.onclick=()=>b.setAttribute('aria-expanded',n.classList.toggle('open'));n.onclick=e=>{if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false')}};
  G('lbx').onclick=()=>G('lb').close();G('lb').onclick=e=>{if(e.target===G('lb'))G('lb').close()};
  document.addEventListener('click',e=>{const i=e.target;if(i.matches&&i.matches('.gal img,.shots img'))zoom(i.src,i.alt,i.dataset.z||i.alt)})});
